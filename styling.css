@@ -10,7 +10,8 @@ body{
     display: grid;
     grid-template-areas:"hd hd" "mn mn" "ft ft";
     grid-template-rows: 2em auto 2em;
-    font-family:Arial, Helvetica, sans-serif;
+    font-family:monospace;
+    background-color: whitesmoke;
 }
 .header{
     grid-area: hd;
@@ -38,8 +39,8 @@ body{
     font-size: 20px;
 }
 .right p{
-    padding: 20px 0px;
-    font-size: 15px;
+    padding: 1rem 0px;
+    font-size: 1rem;
 }
 a{
     text-decoration: none;
@@ -52,3 +53,48 @@ a{
     grid-area: ft;
     text-align: center;
 }
+
+@media only screen and (max-width: 580px) {
+    .main{
+        min-height: 60vh;
+    }
+    .main {
+        grid-template-columns: 1fr;
+        
+        gap: 10px;
+    }
+    .imge{
+        margin-top: 8rem;
+        align-items: center;
+        justify-content: center;
+    }
+    .right {
+        max-width: 100%;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    img{
+        max-width: 14rem;
+    }
+    .right a{
+        margin-top: 15px;
+        font-size: 10px;
+    }
+    .right h2{
+        max-width: 250px;
+        font-size: 22px;
+    }
+    .right p{
+        max-width: 250px;
+        font-size: 13px;  
+    }
+    .footer{
+        margin-top: 10rem;
+        font-size: 10px;
+    }
+    body{
+        font-size: 10px;
+    }
+}
+
